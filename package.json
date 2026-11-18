@@ -1,0 +1,16 @@
+{
+  "name": "after-school-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "seed": "node --env-file-if-exists=.env seed.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "5.1.0",
+    "mongodb": "6.20.0"
+  }
+}
