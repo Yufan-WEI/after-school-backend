@@ -1,0 +1,12 @@
+[
+  {"_id":"robotics","topic":"Robotics Club","location":"Hendon","price":28,"space":5,"category":"STEM","description":"Build a moving robot and program it to complete a challenge.","image":"robotics.png","teacherId":"aisha"},
+  {"_id":"watercolour","topic":"Watercolour Studio","location":"Colindale","price":18,"space":5,"category":"Arts","description":"Mix colours, try new brush techniques and paint a piece to take home.","image":"watercolour.png","teacherId":"maya"},
+  {"_id":"football","topic":"Football Skills","location":"Brent Cross","price":15,"space":5,"category":"Sports","description":"Practise passing and dribbling, then put your skills to work in a match.","image":"football.png","teacherId":"daniel"},
+  {"_id":"maths","topic":"Maths Explorers","location":"Hendon","price":16,"space":5,"category":"STEM","description":"Tackle number puzzles and work together on logic challenges.","image":"maths.png","teacherId":"aisha"},
+  {"_id":"chess","topic":"Chess Club","location":"Golders Green","price":12,"space":5,"category":"Games","description":"Learn opening moves and play friendly games at your own pace.","image":"chess.png","teacherId":"louis"},
+  {"_id":"music","topic":"Music Makers","location":"Colindale","price":22,"space":5,"category":"Arts","description":"Explore rhythm and put together a short piece as a group.","image":"music.png","teacherId":"maya"},
+  {"_id":"coding","topic":"Creative Coding","location":"Hendon","price":24,"space":5,"category":"STEM","description":"Make a simple game and experiment with animation and sound.","image":"coding.png","teacherId":"aisha"},
+  {"_id":"gardening","topic":"Garden Club","location":"Golders Green","price":14,"space":5,"category":"Outdoors","description":"Plant seasonal seeds and learn how to look after them.","image":"gardening.png","teacherId":"daniel"},
+  {"_id":"stories","topic":"Story Workshop","location":"Colindale","price":17,"space":5,"category":"Arts","description":"Invent a character and write a short story to share with the group.","image":"stories.png","teacherId":"louis"},
+  {"_id":"basketball","topic":"Basketball Basics","location":"Brent Cross","price":15,"space":5,"category":"Sports","description":"Learn to shoot, pass and move into space through small-sided games.","image":"basketball.png","teacherId":"daniel"}
+]
