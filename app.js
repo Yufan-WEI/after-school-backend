@@ -131,6 +131,20 @@ export function createApp(store, { origin, editKey, allowLocalEdits = false } = 
     res.json({ lessonId, enrolment: await store.countEnrolment(lessonId) });
   });
 
+  app.get('/', (_req, res) => {
+    res.json({
+      service: 'After Class API (CST3144, M01136720)',
+      routes: {
+        lessons: '/lessons',
+        teachers: '/teachers',
+        images: '/images/:file',
+        orders: 'POST /orders',
+        updateLesson: 'PUT /lessons/:id',
+        enrolment: '/enrolment/:lessonid',
+      },
+    });
+  });
+
   app.use((_req, res) => res.status(404).json({ error: 'Route not found.' }));
   app.use((error, _req, res, _next) => {
     const status = error instanceof ShopError ? error.status : (error.status === 400 || error.status === 413 ? error.status : 500);
